@@ -22,6 +22,7 @@ high|sahul brush cuckoo churrrt
 high|silvereye call
 high|shining bronze-cuckoo call
 
+high|abrupt squeal
 high|australian boobook boobook call
 high|australian magpie call
 high|australian magpie song
@@ -103,6 +104,7 @@ high|forest kingfisher high rolling call
 high|forest kingfisher-like flat trill
 high|four-note low warble
 high|galah chet call
+high|galah titew call
 high|goose-like honk
 high|gremlin chatter
 high|grey butcherbird territorial song
@@ -136,6 +138,7 @@ high|koel-like stilt-like
 high|koel-keek-like high
 high|laughing kookaburra laugh
 high|leaden flycatcher song
+high|leaden flycatcher song-like
 high|lewin's rail kek
 high|lewin's rail-like kek
 high|liquid downslur
@@ -205,6 +208,7 @@ high|possum or tyto
 high|purple swamphen
 high|quark
 high|rallid-like screech
+high|raptor-like chuckle
 high|rattle and creak
 high|repeated rising piping
 high|rhythmic chatter
@@ -277,6 +281,7 @@ high|weird warble
 high|whauw
 high|wheeuw
 high|wheeuw-whoo
+high|wheezy parrot-raptor
 high|whistle at 4.5k
 high|whistle down then up
 high|whistle stepping up
