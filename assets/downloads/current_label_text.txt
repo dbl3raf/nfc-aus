@@ -1,4 +1,4 @@
-EXCLUDE:
+DELC EXCLUDE:
 PRESENT|Masked Lapwing
 PRESENT|Bush Stone-curlew
 PRESENT|Torresian Crow
@@ -9,6 +9,10 @@ PRESENT|Pied Butcherbird
 PRESENT|Pacific Koel coo-ee
 PRESENT|Fan-tailed Cuckoo trill
 
+GATTON EXCLUDE:
+PRESENT|Magpie Goose
+PRESENT|Masked Lapwing
+PRESENT|Plumed Whistling Duck
 
 high|brown honeyeater pew pew pew
 high|brown quail two-short
